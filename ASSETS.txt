@@ -1,6 +1,7 @@
-Realism test scene: asset origins
+Asset origins
 - Body shape, skeleton, clothes, hair, skin photos (man.bin, man_lo.bin): MakeHuman data, CC0 1.0. Rebuilt, retextured and animated for this game.
 - Sky light (env_*.webp): HDRIs distributed as CC0 in @pmndrs/assets.
 - Shirt lettering: Kanit, SIL Open Font License 1.1 (drawn into the texture).
 - House, truck, bull, dog, cats, trees, grass, wood, zinc and concrete textures: made for this game.
 - Model decoding (meshopt.js): meshoptimizer 1.3 by Arseny Kapoulkine, MIT License.
+- Keeper heads, eyes, lashes and hair (heads.bin, h_*.webp): MakeHuman data and community hair packs by Margaret Toigo, Elvaerwyn and RehmanPolanski, CC0 1.0. Refitted, retinted and given new face dials for this game.
