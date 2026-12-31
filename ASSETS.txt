@@ -1,0 +1,5 @@
+Realism test scene: asset origins
+- Body shape, skeleton, clothes, hair, skin photos (man.glb, man_lo.glb): MakeHuman data, CC0 1.0. Rebuilt, retextured and animated for this game.
+- Sky light (env_*.webp): HDRIs distributed as CC0 in @pmndrs/assets.
+- Shirt lettering: Kanit, SIL Open Font License 1.1 (drawn into the texture).
+- House, truck, bull, dog, cats, trees, grass, wood, zinc and concrete textures: made for this game.
