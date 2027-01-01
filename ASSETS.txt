@@ -6,3 +6,4 @@ Asset origins
 - Model decoding (meshopt.js): meshoptimizer 1.3 by Arseny Kapoulkine, MIT License.
 - Keeper heads, eyes, lashes and hair (heads.bin, h_*.webp): MakeHuman data and community hair packs by Margaret Toigo, Elvaerwyn and RehmanPolanski, CC0 1.0. Refitted, retinted and given new face dials for this game.
 Zodiac medallions (zodiac.webp): animal outlines from Noto Emoji, Copyright 2013 Google LLC, SIL Open Font License 1.1
+- Round-card women (woman.bin, woman_lo.bin): MakeHuman data and community hair packs by Margaret Toigo and Elvaerwyn, CC0 1.0. Rebuilt with new faces, skin, clothes and sash for this game.
