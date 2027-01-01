@@ -5,3 +5,4 @@ Asset origins
 - House, truck, bull, dog, cats, trees, grass, wood, zinc and concrete textures: made for this game.
 - Model decoding (meshopt.js): meshoptimizer 1.3 by Arseny Kapoulkine, MIT License.
 - Keeper heads, eyes, lashes and hair (heads.bin, h_*.webp): MakeHuman data and community hair packs by Margaret Toigo, Elvaerwyn and RehmanPolanski, CC0 1.0. Refitted, retinted and given new face dials for this game.
+Zodiac medallions (zodiac.webp): animal outlines from Noto Emoji, Copyright 2013 Google LLC, SIL Open Font License 1.1
